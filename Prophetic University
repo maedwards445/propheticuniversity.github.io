@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prophetic University - Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Prophetic University</h1>
+    <nav>
+      <a href="index.html">Welcome</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>HEYYY FROM Rene The Purpose Coach</h2>
+    <p>
+      We are so excited to welcome you into this community of prophetic learners and seekers.
+      At Prophetic University, our goal is to guide you on a journey of deeper spiritual insight,
+      prophetic understanding, and personal growth. We believe that God has called each of you
+      here for a purpose, and we are honored to be part of your journey.
+    </p>
+    <p>
+      Over the next few months, you will be challenged, inspired, and equipped with the tools and
+      knowledge to sharpen your prophetic gifts. Whether you are just beginning your prophetic walk
+      or looking to deepen your existing gifts, this is a place where you can learn, grow, and be empowered.
+    </p>
+    <p>
+      This guide will provide you with everything you need to navigate your time here—course expectations,
+      class structure, fees, and resources. We encourage you to fully commit to this process, stay engaged,
+      and participate actively in both the virtual classes and self-guided lessons.
+    </p>
+    <p>
+      Welcome to Prophetic University—let’s embark on this journey together!
+    </p>
+    <p class="signature">
+      Blessings,<br>
+      Apostle Rene<br>
+      Founder & Director, Prophetic University
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Prophetic University</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Apostle Rene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Prophetic University</h1>
+    <nav>
+      <a href="index.html">Welcome</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>About Apostle Rene – Founder of Prophetic University</h2>
+    <p>
+      Apostle Rene is a certified professional life coach with a wealth of experience in both ministry
+      and personal development. As an affirmed Apostle and an office Prophet, Apostle Rene carries a
+      divine mantle to teach, equip, and activate others in their prophetic calling.
+    </p>
+    <p>
+      With God-given revelation and wisdom concerning the prophetic and the spiritual realm, Apostle Rene
+      is deeply committed to guiding students on their journey to spiritual maturity. Through years of
+      dedicated ministry and service, Apostle Rene has cultivated a profound understanding of how to
+      navigate the complexities of the prophetic.
+    </p>
+    <p>
+      At Prophetic University, Apostle Rene brings a unique blend of life coaching and prophetic insight,
+      offering students the tools, knowledge, and mentorship needed to grow in their gifting and fulfill
+      their God-given purpose. The university is more than a place of learning—it's a community where
+      emerging prophets and leaders are empowered to hear and speak the voice of God with clarity,
+      confidence, and integrity.
+    </p>
+    <p>
+      With an unwavering commitment to excellence and spiritual growth, Apostle Rene invites you to join
+      Prophetic University and step into your calling with boldness.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Prophetic University</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #f4f9ff;
+  color: #001f3f; /* navy */
+}
+
+header {
+  background-color: #001f3f; /* navy */
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #87ceeb; /* sky blue */
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+}
+
+h2 {
+  color: #001f3f;
+}
+
+.signature {
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+footer {
+  background-color: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
